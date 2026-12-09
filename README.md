@@ -1,2 +1,2 @@
-# parking-sensor-final
+# arduino projects
 parking sensor made by me
