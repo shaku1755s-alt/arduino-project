@@ -1,29 +1,19 @@
-# Parking Sensor
+# Push Button LED
 
-An Arduino ultrasonic parking sensor that lights a green/yellow/red LED and sounds a buzzer as an object gets closer.
+An Arduino push button that turns an LED on while it is held down.
 
-![Parking sensor demo](images/parking_sensor.jpg)
+![Push button LED demo](images/push_led_button.jpg)
 
 ## Pin Map
 
 | Component | Arduino Pin |
 |-----------|-------------|
-| HC-SR04 Trig | 9 |
-| HC-SR04 Echo | 10 |
-| Green LED | 5 |
-| Yellow LED | 6 |
-| Red LED | 7 |
-| Buzzer | 8 |
+| Push button | 2 (INPUT_PULLUP, other leg to GND) |
+| LED | 13 |
 
 ## Behavior
 
-| Distance | LED | Buzzer |
-|----------|-----|--------|
-| < 20 cm | Red | 1000 Hz |
-| 20–50 cm | Yellow | 500 Hz |
-| 50–100 cm | Green | Off |
-| > 100 cm | Off | Off |
-
-## Usage
-
-Open `parking_sensor.ino` in the Arduino IDE, upload to an Uno, and wire as per the pin map.
+| Button | LED |
+|--------|-----|
+| Pressed | On |
+| Released | Off |
