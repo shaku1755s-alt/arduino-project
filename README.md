@@ -1,19 +1,2 @@
-# Push Button LED
-
-An Arduino push button that turns an LED on while it is held down.
-
-![Push button LED demo](images/push_led_button.jpg)
-
-## Pin Map
-
-| Component | Arduino Pin |
-|-----------|-------------|
-| Push button | 2 (INPUT_PULLUP, other leg to GND) |
-| LED | 13 |
-
-## Behavior
-
-| Button | LED |
-|--------|-----|
-| Pressed | On |
-| Released | Off |
+# AirSense-r-Code
+Codebase for AirSense-R, a multimodal robotic indoor air-quality monitoring system. Includes data-logging for CO₂, PM, temp/humidity, pressure, IMU, LiDAR mapping, IR-camera capture, motor control, and the full technical-validation pipeline used to generate the dataset.
